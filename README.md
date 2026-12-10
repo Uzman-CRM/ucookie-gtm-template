@@ -55,7 +55,7 @@ The template requests access to: the seven Consent Mode types (read and write), 
 
 ## Submitting to the Community Template Gallery
 
-1. Copy the contents of this folder (`template.tpl`, `metadata.yaml`, `LICENSE`, `README.md`) to the **root** of a public GitHub repository.
+1. Copy the contents of this folder (`template.tpl`, `metadata.yaml`, `LICENSE`, `NOTICE`, `README.md`) to the **root** of a public GitHub repository.
 2. Edit `metadata.yaml`: set `homepage` and `documentation` to real URLs.
 3. Commit and push. Copy the full **commit sha** of that commit (`git rev-parse HEAD`).
 4. Put that sha in `metadata.yaml` under `versions[0].sha`. The sha must point to a commit that contains the final `template.tpl`. Commit and push again; because the sha refers to the earlier commit, use the sha of the commit that last changed `template.tpl`, not the one that edits `metadata.yaml`.
